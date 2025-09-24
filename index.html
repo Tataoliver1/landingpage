@@ -1,250 +1,272 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-BR" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Landing Page</title>
-  <link rel="preconnect" href="https://fonts.gstatic.com">
-  <link
-    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@900&family=Open+Sans:ital,wght@0,400;0,700;1,400&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/elements.css">
-  <link rel="stylesheet" href="css/classes.css">
-  <link rel="stylesheet" href="css/menu.css">
-  <link rel="stylesheet" href="css/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex Vektor - Estrategista Digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js" defer></script>
+<link rel="stylesheet" href="/index.css">
 </head>
+<body class="bg-gray-900 text-white font-sans">
 
-<body>
-
-  <!-- Checkbox usado para abrir/fechar o menu em mobile -->
-  <input id="close-menu" class="close-menu" type="checkbox" aria-label="Close menu" role="button">
-  <label class="close-menu-label" for="close-menu" title="close menu"></label>
-
-  <!-- MENU -->
-  <aside class="menu white-bg">
-    <div class="main-content menu-content">
-      <h1 onclick="getElementById('close-menu').checked = false;">
-        <a href="#home">LOGO</a>
-      </h1>
-
-      <nav>
-        <ul onclick="getElementById('close-menu').checked = false;">
-          <li><a href="#intro">Sobre mim</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#experiencia">Experiência</a></li>
-          <li><a href="#contact">Contato</a></li>
-        </ul>
-      </nav>
-    </div>
-  </aside>
-
-  <!-- Espaço para o menu não sobrepor o conteúdo -->
-  <div class="menu-spacing"></div>
-
-  <!-- HOME -->
-  <section id="home" class="intro main-bg section">
-    <div class="main-content intro-content">
-      <div class="intro-text-content">
-        <h2>January brings us Firefox 85</h2>
-        <p>To wrap up January, we are proud to bring you the release of Firefox 85. In this version we are bringing you
-          support for the :focus-visible pseudo-class in CSS and associated devtools, and the complete removal of Flash
-          support from Firefox.</p>
-      </div>
-      <div class="intro-img">
-        <img src="assets/img/javascript.svg" alt="Logo de HTML, CSS e JS.">
-      </div>
-    </div>
-  </section>
-
-  <!-- SOBRE MIM -->
-  <section id="intro" class="white-bg section">
-    <div class="main-content top3-content">
-      <h2>News coverage and some surprises</h2>
-      <p>The release of Apple Silicon-based Macs at the end of last year generated a flurry of news coverage and some
-        surprises at the machine’s performance. This post details some background information on the experience of
-        porting Firefox to run natively on these CPUs.</p>
-      <p>We’ll start with some background on the Mac transition and give an overview of Firefox internals that needed to
-        know about the new architecture, before moving on to the concept of Universal Binaries.</p>
-      <p>We’ll then explain how DRM/EME works on the new platform, talk about our experience with macOS Big Sur, and
-        discuss various updater problems we had to deal with. We’ll conclude with the release and an overview of various
-        other improvements that are in the pipeline.</p>
-    </div>
-  </section>
-
-  <!-- PROJETOS -->
-  <section id="projetos" class="main-bg section">
-    <div class="main-content grid-one-content">
-      <h2 class="grid-main-heading">Meus Projetos</h2>
-      <p class="grid-description">Aqui estão alguns dos meus trabalhos recentes.</p>
-
-      <div class="projetos">
-        <article>
-          <h3>Projeto 1</h3>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis cum delectus molestias. Atque doloribus
-            nobis laudantium esse ut, non commodi maxime distinctio veritatis unde, reprehenderit minus ad dolores
-            provident maiores.</p>
-        </article>
-        <article>
-          <h3>Projeto 2</h3>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis cum delectus molestias. Atque doloribus
-            nobis laudantium esse ut, non commodi maxime distinctio veritatis unde, reprehenderit minus ad dolores
-            provident maiores.</p>
-        </article>
-        <article>
-          <h3>Projeto 3</h3>
-          <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis cum delectus molestias. Atque doloribus
-            nobis laudantium esse ut, non commodi maxime distinctio veritatis unde, reprehenderit minus ad dolores
-            provident maiores.</p>
-        </article>
-      </div>
-
-      <div class="grid">
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=1" alt="random image from unsplash" />
+    <!-- Header -->
+    <header class="bg-gray-900/80 backdrop-blur-sm sticky top-0 z-50 transition-all duration-300">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-cyan-400 hover:text-cyan-300 transition">Alex Vektor</a>
+            <div class="hidden md:flex space-x-6 items-center">
+                <a href="#inicio" class="text-gray-300 hover:text-cyan-400 transition">Início</a>
+                <a href="#servicos" class="text-gray-300 hover:text-cyan-400 transition">Serviços</a>
+                <a href="#sobre" class="text-gray-300 hover:text-cyan-400 transition">Sobre</a>
+                <a href="#portfolio" class="text-gray-300 hover:text-cyan-400 transition">Portfólio</a>
+                <a href="#planos" class="text-gray-300 hover:text-cyan-400 transition">Planos</a>
+                <a href="#contato" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 px-4 rounded-full transition">Contato</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-white focus:outline-none">
+                    <svg id="hamburger-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    <svg id="close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800">
+            <a href="#inicio" class="block py-2 px-4 text-sm text-gray-300 hover:bg-gray-700 hover:text-cyan-400">Início</a>
+            <a href="#servicos" class="block py-2 px-4 text-sm text-gray-300 hover:bg-gray-700 hover:text-cyan-400">Serviços</a>
+            <a href="#sobre" class="block py-2 px-4 text-sm text-gray-300 hover:bg-gray-700 hover:text-cyan-400">Sobre</a>
+            <a href="#portfolio" class="block py-2 px-4 text-sm text-gray-300 hover:bg-gray-700 hover:text-cyan-400">Portfólio</a>
+            <a href="#planos" class="block py-2 px-4 text-sm text-gray-300 hover:bg-gray-700 hover:text-cyan-400">Planos</a>
+            <a href="#contato" class="block py-4 px-4 text-center text-sm bg-cyan-500 text-white font-bold hover:bg-cyan-600">Contato</a>
         </div>
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=2" alt="random image from unsplash" />
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="min-h-screen flex items-center bg-cover bg-center" style="background-image: url('https://picsum.photos/1920/1080?grayscale&blur=2');">
+            <div class="bg-black bg-opacity-60 w-full h-full absolute"></div>
+            <div class="container mx-auto px-6 text-center relative z-10">
+                <div class="animate-on-scroll">
+                    <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-4">Transforme Cliques em Clientes</h1>
+                    <p class="text-lg md:text-xl text-cyan-300 mb-8 max-w-3xl mx-auto">Especialista em tráfego pago e gestão de mídias sociais que impulsiona o crescimento do seu negócio.</p>
+                    <a href="#contato" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full text-lg transition transform hover:scale-105">Quero Vender Mais</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicos" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6 text-center">
+                <div class="animate-on-scroll">
+                    <h2 class="text-4xl font-bold mb-2">Serviços que Geram Resultados</h2>
+                    <p class="text-gray-400 mb-12">Estratégias personalizadas para atingir seus objetivos.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-gray-900 rounded-lg p-8 shadow-lg transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll delay-1">
+                        <i class="fas fa-bullhorn fa-3x text-cyan-400 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3">Tráfego Pago (Ads)</h3>
+                        <p class="text-gray-400">Criação e otimização de campanhas no Google Ads, Facebook Ads, Instagram Ads e outras plataformas para atrair o público certo e maximizar seu ROI.</p>
+                    </div>
+                    <!-- Service Card 2 -->
+                    <div class="bg-gray-900 rounded-lg p-8 shadow-lg transform hover:-translate-y-2 transition-transform duration-300 animate-on-scroll delay-2">
+                        <i class="fas fa-share-alt fa-3x text-cyan-400 mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3">Gestão de Mídias Sociais</h3>
+                        <p class="text-gray-400">Desenvolvimento de conteúdo, agendamento de posts, interação com a comunidade e análise de métricas para construir uma presença online forte e engajada.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="sobre" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/3 animate-on-scroll">
+                    <img src="https://picsum.photos/500/500?random=1" alt="Alex Vektor" class="rounded-full shadow-2xl mx-auto">
+                </div>
+                <div class="md:w-2/3 text-center md:text-left animate-on-scroll delay-1">
+                    <h2 class="text-4xl font-bold mb-4">Olá, eu sou Alex Vektor.</h2>
+                    <p class="text-gray-400 text-lg mb-4">Com mais de 8 anos de experiência no campo de batalha do marketing digital, minha missão é simples: usar dados e criatividade para transformar seus desafios em oportunidades de crescimento. Eu não apenas gerencio campanhas, eu construo pontes entre sua marca e seus clientes ideais.</p>
+                    <p class="text-gray-400 text-lg">Sou obcecado por métricas, apaixonado por estratégia e comprometido com o seu sucesso.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 animate-on-scroll">
+                    <h2 class="text-4xl font-bold mb-2">Resultados Comprovados</h2>
+                    <p class="text-gray-400">Veja o impacto do meu trabalho em alguns projetos.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <!-- Portfolio Card 1 -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg animate-on-scroll delay-1">
+                        <img src="https://picsum.photos/600/400?random=2" alt="Clínica de Estética" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Clínica de Estética</h3>
+                            <p class="text-gray-400 mb-4">Aumento de 300% na geração de leads qualificados em 3 meses.</p>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Google Ads</span>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Instagram Ads</span>
+                        </div>
+                    </div>
+                    <!-- Portfolio Card 2 -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg animate-on-scroll delay-2">
+                        <img src="https://picsum.photos/600/400?random=3" alt="E-commerce de Moda" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">E-commerce de Moda</h3>
+                            <p class="text-gray-400 mb-4">Retorno sobre investimento (ROAS) de 8x com campanhas de remarketing.</p>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Facebook Ads</span>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Social Media</span>
+                        </div>
+                    </div>
+                    <!-- Portfolio Card 3 -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg animate-on-scroll delay-3">
+                        <img src="https://picsum.photos/600/400?random=4" alt="App de Delivery" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">App de Delivery</h3>
+                            <p class="text-gray-400 mb-4">Redução de 40% no Custo por Instalação (CPI) e aumento do engajamento.</p>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">TikTok Ads</span>
+                             <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Gestão de Conteúdo</span>
+                        </div>
+                    </div>
+                    <!-- Portfolio Card 4 -->
+                    <div class="bg-gray-900 rounded-lg overflow-hidden shadow-lg animate-on-scroll delay-4">
+                        <img src="https://picsum.photos/600/400?random=7" alt="Software SaaS" class="w-full h-48 object-cover">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold mb-2">Software SaaS</h3>
+                            <p class="text-gray-400 mb-4">Crescimento de 50% na base de usuários através de conteúdo estratégico.</p>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">SEO</span>
+                            <span class="bg-cyan-900/50 text-cyan-300 text-sm font-semibold mr-2 px-2.5 py-0.5 rounded">Marketing de Conteúdo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="depoimentos" class="py-20 bg-gray-900">
+             <div class="container mx-auto px-6">
+                <div class="text-center mb-12 animate-on-scroll">
+                    <h2 class="text-4xl font-bold mb-2">O Que Meus Clientes Dizem</h2>
+                    <p class="text-gray-400">A confiança é a base de todo grande projeto.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Testimonial 1 -->
+                    <div class="bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll delay-1">
+                        <p class="text-gray-300 italic mb-4">"O trabalho do Alex foi um divisor de águas para nós. Ele não só aumentou nossas vendas, como nos ajudou a entender nosso público de uma forma que nunca tínhamos conseguido antes."</p>
+                        <div class="flex items-center">
+                            <img src="https://picsum.photos/100/100?random=5" class="w-12 h-12 rounded-full mr-4" alt="Cliente 1">
+                            <div>
+                                <p class="font-bold">Juliana Silva</p>
+                                <p class="text-sm text-gray-400">CEO, Estilo & Cia</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll delay-2">
+                        <p class="text-gray-300 italic mb-4">"Profissionalismo e resultados. É assim que eu descrevo o Alex. Nossas redes sociais nunca estiveram tão ativas e o retorno dos anúncios superou todas as expectativas."</p>
+                        <div class="flex items-center">
+                            <img src="https://picsum.photos/100/100?random=6" class="w-12 h-12 rounded-full mr-4" alt="Cliente 2">
+                            <div>
+                                <p class="font-bold">Ricardo Mendes</p>
+                                <p class="text-sm text-gray-400">Fundador, Sabor Local Delivery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="planos" class="py-20 bg-gray-800">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 animate-on-scroll">
+                    <h2 class="text-4xl font-bold mb-2">Planos Flexíveis</h2>
+                    <p class="text-gray-400">Investimento transparente para o crescimento do seu negócio.</p>
+                </div>
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <!-- Pricing Card 1 -->
+                    <div class="bg-gray-900 rounded-lg p-8 shadow-lg flex flex-col animate-on-scroll delay-1">
+                        <h3 class="text-2xl font-bold text-cyan-400 mb-4">Essencial</h3>
+                        <p class="text-gray-400 mb-6 flex-grow">Ideal para negócios que estão começando a investir em tráfego.</p>
+                        <ul class="text-gray-300 space-y-2 mb-8">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Gestão de 1 plataforma</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Relatórios mensais</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Suporte via e-mail</li>
+                        </ul>
+                        <a href="#contato" class="mt-auto bg-gray-700 text-white font-bold py-3 px-6 rounded-full text-center hover:bg-gray-600 transition">Consultar Valor</a>
+                    </div>
+                    <!-- Pricing Card 2 (Featured) -->
+                    <div class="bg-cyan-600 text-white rounded-lg p-8 shadow-2xl flex flex-col ring-4 ring-cyan-400 transform scale-105 animate-on-scroll delay-2">
+                        <h3 class="text-3xl font-bold mb-4">Crescimento</h3>
+                        <p class="text-cyan-100 mb-6 flex-grow">A solução completa para escalar suas vendas e presença online.</p>
+                        <ul class="space-y-2 mb-8">
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2"></i>Gestão de até 3 plataformas</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2"></i>Gestão de mídias sociais</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2"></i>Relatórios quinzenais</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle mr-2"></i>Suporte prioritário via WhatsApp</li>
+                        </ul>
+                        <a href="#contato" class="mt-auto bg-white text-cyan-600 font-bold py-3 px-6 rounded-full text-center hover:bg-gray-200 transition">Consultar Valor</a>
+                    </div>
+                    <!-- Pricing Card 3 -->
+                    <div class="bg-gray-900 rounded-lg p-8 shadow-lg flex flex-col animate-on-scroll delay-3">
+                        <h3 class="text-2xl font-bold text-cyan-400 mb-4">Personalizado</h3>
+                        <p class="text-gray-400 mb-6 flex-grow">Uma estratégia sob medida para as necessidades exclusivas da sua empresa.</p>
+                        <ul class="text-gray-300 space-y-2 mb-8">
+                             <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Tudo do plano Crescimento</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Consultoria estratégica</li>
+                             <li class="flex items-center"><i class="fas fa-check-circle text-cyan-400 mr-2"></i>Reuniões de alinhamento</li>
+                        </ul>
+                        <a href="#contato" class="mt-auto bg-gray-700 text-white font-bold py-3 px-6 rounded-full text-center hover:bg-gray-600 transition">Consultar Valor</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contato" class="py-20 bg-gray-900">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 animate-on-scroll">
+                    <h2 class="text-4xl font-bold mb-2">Vamos Conversar?</h2>
+                    <p class="text-gray-400">Preencha o formulário e vamos agendar uma conversa sem compromisso.</p>
+                </div>
+                <div class="max-w-2xl mx-auto bg-gray-800 p-8 rounded-lg shadow-lg animate-on-scroll delay-1">
+                    <form action="#" method="POST">
+                        <div class="mb-4">
+                            <label for="name" class="block text-gray-300 mb-2">Nome</label>
+                            <input type="text" id="name" name="name" class="w-full bg-gray-700 border border-gray-600 rounded-lg py-2 px-3 text-white focus:outline-none focus:border-cyan-500" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="email" class="block text-gray-300 mb-2">E-mail</label>
+                            <input type="email" id="email" name="email" class="w-full bg-gray-700 border border-gray-600 rounded-lg py-2 px-3 text-white focus:outline-none focus:border-cyan-500" required>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-300 mb-2">Mensagem</label>
+                            <textarea id="message" name="message" rows="4" class="w-full bg-gray-700 border border-gray-600 rounded-lg py-2 px-3 text-white focus:outline-none focus:border-cyan-500" required></textarea>
+                        </div>
+                        <div class="text-center">
+                            <button type="submit" class="bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-3 px-8 rounded-full text-lg transition transform hover:scale-105">Enviar Mensagem</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 border-t border-gray-700 py-8">
+        <div class="container mx-auto px-6 text-center text-gray-400">
+            <div class="mb-4">
+                <a href="#" class="text-2xl hover:text-cyan-400 mx-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-2xl hover:text-cyan-400 mx-3"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="text-2xl hover:text-cyan-400 mx-3"><i class="fab fa-whatsapp"></i></a>
+            </div>
+            <p>&copy; <span id="current-year">2024</span> Alex Vektor. Todos os direitos reservados.</p>
         </div>
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=3" alt="random image from unsplash" />
-        </div>
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=4" alt="random image from unsplash" />
-        </div>
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=5" alt="random image from unsplash" />
-        </div>
-        <div class="projetos-img">
-          <img src="https://source.unsplash.com/random/360x360?r=6" alt="random image from unsplash" />
-        </div>
-      </div>
-    </div>
-  </section>
+    </footer>
 
-  <!-- EXPERIÊNCIA -->
-  <section id="experiencia" class="white-bg section">
-    <div class="main-content">
-      <h2>Minha Experiência</h2>
-      <article>
-        <h3>Experiência 1</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Debitis cum delectus molestias.</p>
-      </article>
-      <article>
-        <h3>Experiência 2</h3>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis cum delectus molestias. Atque doloribus
-          nobis laudantium esse ut, non commodi maxime distinctio veritatis unde, reprehenderit minus ad dolores
-          provident maiores.</p>
-      </article>
-      <article>
-        <h3>Experiência 3</h3>
-        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Debitis cum delectus molestias. Atque doloribus
-          nobis laudantium esse ut, non commodi maxime distinctio veritatis unde, reprehenderit minus ad dolores
-          provident maiores.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- TABELA -->
-  <section class="white-bg section">
-    <div class="main-content">
-      <h2>Tabela de Teste</h2>
-      <table>
-        <thead>
-          <tr>
-            <th>Title 1</th>
-            <th>Title 2</th>
-            <th>Title 3</th>
-            <th>Title 4</th>
-            <th>Title 5</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Content 1</td>
-            <td>Content 2</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-          </tr>
-          <tr>
-            <td>Content 1</td>
-            <td>Content 2</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-          </tr>
-          <tr>
-            <td>Content 1</td>
-            <td>Content 2</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-            <td>Content 3</td>
-          </tr>
-        </tbody>
-        <tfoot>
-          <tr>
-            <td colspan="4"></td>
-            <td>Testando</td>
-          </tr>
-        </tfoot>
-      </table>
-    </div>
-  </section>
-
-  <!-- CONTATO -->
-  <section id="contact" class="intro main-bg section">
-    <div class="main-content intro-content">
-      <div class="intro-text-content">
-        <h2>Entre em contato</h2>
-        <p>Preencha o formulário abaixo para falar comigo.</p>
-      </div>
-      <div class="intro-img">
-        <img src="assets/img/javascript.svg" alt="Logo de HTML, CSS e JS.">
-      </div>
-      <form action="#" method="post" class="contact-form">
-        <fieldset class="form-grid">
-          <legend>Contact me</legend>
-
-          <div class="form-group">
-            <label for="first-name">First name</label>
-            <input type="text" name="first-name" id="first-name" placeholder="Your name">
-          </div>
-
-          <div class="form-group">
-            <label for="last-name">Last name</label>
-            <input type="text" name="last-name" id="last-name" placeholder="Your last name">
-          </div>
-
-          <div class="form-group">
-            <label for="email">E-mail</label>
-            <input type="email" name="email" id="email" placeholder="Your e-mail">
-          </div>
-
-          <div class="form-group full-width">
-            <label for="message">Message</label>
-            <textarea name="message" id="message" cols="30" rows="10" placeholder="Your message"></textarea>
-          </div>
-
-          <div class="form-group full-width">
-            <button type="submit">Send message</button>
-          </div>
-        </fieldset>
-      </form>
-    </div>
-  </section>
-
-  <!-- RODAPÉ -->
-  <footer id="footer" class="footer white-bg">
-    <p>
-      <a rel="nofollow" target="_blank" href="https://www.linkedin.com/in/thalitaoliveira-dev/">
-        Feito com <span class="heart">❤</span> por Tatá Oliver
-      </a>
-    </p>
-  </footer>
-
-  <a class="back-to-top" href="#">➤</a>
+<script type="module" src="/index.tsx"></script>
 </body>
-
 </html>
